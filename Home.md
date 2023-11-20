@@ -23,3 +23,7 @@ Example: `?command=echo/Hello`
 
 > [!IMPORTANT]
 > In the http parameters the command parameters are seperated by /
+
+## Seperating parameters
+Command parameters are seperated by & because when a paramter contains a space it would be counted as 2 parameters.
+But sometimes no parameters contain any spaces and then it would be possible to seperate them by space (https://github.com/CleverLemming1337/CubeOS/issues/5)
