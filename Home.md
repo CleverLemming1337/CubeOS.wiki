@@ -2,6 +2,7 @@ Welcome to the CubeOS wiki!
 
 CubeOS is a shell simulation in which you can create and edit files.
 
+You can try it here: https://cleverlemming1337.github.io/CubeOS/
 
 Here are some special features of CubeOS:
 
@@ -23,7 +24,3 @@ Example: `?command=echo/Hello`
 
 > [!IMPORTANT]
 > In the http parameters the command parameters are seperated by /
-
-## Seperating parameters
-Command parameters are seperated by & because when a paramter contains a space it would be counted as 2 parameters.
-But sometimes no parameters contain any spaces and then it would be possible to seperate them by space (https://github.com/CleverLemming1337/CubeOS/issues/5)
