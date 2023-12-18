@@ -1,0 +1,1 @@
+A filesystem can have a message. It‘s shown when loading a filesystem with the [[FS]] command. It can be set with the [[MSG]] command. 
