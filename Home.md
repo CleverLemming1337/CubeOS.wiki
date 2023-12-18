@@ -13,10 +13,10 @@ Currently CubeOS does not have directories.
 You can create and edit files. You can use any name, but some file types are special:
 
 ### .int files
-A .int file can only contain numbers. To edit them, you use the `[[INT]]` command.
+A .int file can only contain numbers. To edit them, you use the [[INT]] command.
 
 ### .js files
-You can write any text into a .js file. But you can run JavaScript in the file with the `[[RUN]]` command.
+You can write any text into a .js file. But you can run JavaScript in the file with the [[RUN]] command.
 
 ## HTTP parameters
 You can set the http parameter `command` to set a command that gets executed when opening the link.
