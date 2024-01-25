@@ -9,6 +9,8 @@
 
 [[EDIT]]
 
+[[CREATE]]
+
 ---
 
 [[WRITE]] (deprecated)
