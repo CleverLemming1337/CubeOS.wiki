@@ -1,6 +1,14 @@
 # [[Home]]
 
 # Commands
-[[Echo]]
+[[ECHO]]
 
-[[Fs]]
+[[FS]]
+
+[[RUN]]
+
+[[EDIT]]
+
+---
+
+[[WRITE]] (deprecated)
